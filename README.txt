@@ -34,8 +34,8 @@ Go 入门应用程序包含以下文件：
 
 *   Godeps/
 
-        This directory contains the app's dependencies and is created by the Godep tool.
-        此目录包含应用程序的依赖项，由 Godep 工具创建。
+        This directory contains the app's dependencies and is created by the Godeps tool.
+        此目录包含应用程序的依赖项，由 Godeps 工具创建。
 
 
 
